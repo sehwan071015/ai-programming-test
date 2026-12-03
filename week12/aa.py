@@ -11,3 +11,4 @@ df["과목"].unique() # ['수학' '프로그래밍' '영어' '프로그래밍 ']
 df["점수"].describe() # max 999.0 min -5.0 ← 점수인데?
 
 df = pd.read_csv("scores_2026_cp949.csv")
+df.shape # (114, 5)
